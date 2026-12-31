@@ -41,7 +41,7 @@ nav ul a:hover{color:var(--ink)}
 @media(max-width:640px){nav ul{display:none}nav .wrap{flex-wrap:nowrap;gap:12px}nav .brand img.name{height:20px}nav .btn{white-space:nowrap}nav .btn{margin-left:auto;min-height:44px;padding:0 18px}}
 </style>
 <nav><div class="wrap">
-  <a class="brand" href="#top" aria-label="Chrome Eclipse home"><img src="art/ring-small.png" alt=""><img class="name" src="art/name.png" alt=""></a>
+  <a class="brand" href="#top" aria-label="Chrome Eclipse home"><img src="art/ring-small.png" alt=""><img class="name" src="art/name.svg" alt=""></a>
   <ul><li><a href="#bar">The bar</a></li><li><a href="#inside">Ingredients</a></li><li><a href="#strength">Strength</a></li><li><a href="#how">How it works</a></li></ul>
   <a class="btn" href="#reserve">Reserve</a>
 </div></nav>
@@ -85,7 +85,7 @@ figure{margin:0}
 </style>
 <header class="hero band" id="top"><div class="wrap">
   <div>
-    <h1><img src="art/title.png" alt="Chrome Eclipse"></h1>
+    <h1><img src="art/title.svg" alt="Chrome Eclipse"></h1>
     <p class="lead">A pre-workout you eat. Crispy rice treat on the outside, <strong>a full pre-workout stack</strong> on the inside, with <strong>300mg of caffeine</strong> in every bar.</p>
     <a class="btn" href="#reserve">Reserve your bars</a>
     <p class="soon">Small batch, made in Yreka. Pre-orders opening soon.</p>
@@ -198,6 +198,7 @@ figure{margin:0}
 #reserve .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:start}
 #reserve p{color:var(--dim)}
 form{background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:clamp(18px,3vw,32px);display:grid;gap:16px}
+.bite{display:grid;gap:22px;justify-items:center}.bite form{width:100%}.bite>img{width:min(62%,340px);height:auto}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 label{display:grid;gap:6px;font-weight:600;font-size:15px}
 label small{font-weight:400;color:#8a8a92}
@@ -216,6 +217,7 @@ input:focus,select:focus,textarea:focus{border-color:#c9c9cf;outline:none;box-sh
     <h2 class="chrome">Get in the first batch</h2>
     <p>First batches are small. Reserve now and you'll hear from us before anyone else. Your answers also help us set the price and pick the first flavor.</p>
   </div>
+  <div class="bite"><img src="art/teeth-top.svg" alt="">
   <form id="f" novalidate>
     <div class="two">
       <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
@@ -237,6 +239,7 @@ input:focus,select:focus,textarea:focus{border-color:#c9c9cf;outline:none;box-sh
     <button class="btn" type="submit" id="go">Reserve my spot</button>
     <p id="msg" role="status"></p>
   </form>
+  <img src="art/teeth-bottom.svg" alt=""></div>
 </div></section>
 
 <style>
@@ -260,7 +263,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
   </ul>
 </div></section>
 <footer><div class="wrap">
-  <a class="brand" href="#top"><img src="art/ring-small.png" alt=""><img class="name" src="art/name.png" alt="Chrome Eclipse"></a>
+  <a class="brand" href="#top"><img src="art/ring-small.png" alt=""><img class="name" src="art/name.svg" alt="Chrome Eclipse"></a>
   <span>Yreka, California · © 2026 Chrome Eclipse</span>
 </div></footer>
 
